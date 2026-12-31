@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-navy-950: #11243f;
+  --color-navy-900: #1b365d;
+  --color-navy-800: #254878;
+  --color-brand-600: #245494;
+  --color-brand-500: #2e67b2;
+  --color-brand-50: #eef3f9;
+  --color-gold-500: #c78b00;
+  --color-gold-400: #dca010;
+  --color-gold-50: #fbf6e8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: var(--font-sans);
+    background-color: #f5f6f8;
+    color: #172233;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd2dc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9aa5b4;
+}
+
+/* Crisp drag feedback for calendar board */
+.drag-over-cell {
+  background-color: #eef3f9 !important;
+  outline: 2px dashed #245494;
+  outline-offset: -2px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
